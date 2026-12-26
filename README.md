@@ -31,6 +31,14 @@ Linear regression built from the maths up in NumPy and SciPy, then used to study
 - Shows the textbook formula getting **7** digits right where QR gets **11**
 - p-values, confidence and prediction intervals, ridge, lasso and assumption checks, tested against statsmodels and scikit-learn
 
+| Project | What it does | Result |
+|---|---|---|
+| 🛒 [SmartCart](https://github.com/iamZaheer01/SmartCart-Customer-Segmentation) | Groups 2,240 shoppers by how they buy, using K-Means | Three segments, plus a win-back list of 239 quiet customers behind 24% of spend |
+| 🩺 [NovaGen](https://github.com/iamZaheer01/NovaGen-Health-Risk-Classifier) | Classifies health risk from lifestyle data, comparing five models | Tuned Random Forest: 93.9% test accuracy, 0.985 ROC-AUC |
+| 🛍️ [ShopSmart](https://github.com/iamZaheer01/ShopSmart-Purchase-Intent-Predictor) | Predicts which online shoppers will buy, using a decision tree | Catches 83% of buyers at 50% precision |
+| 🏦 [RiskRadar](https://github.com/iamZaheer01/RiskRadar) | Screens loan applications, comparing three models | Logistic Regression: 88% accuracy, 0.81 F1 |
+| 🎟️ [Eventra](https://github.com/iamZaheer01/Eventra) (group project) | Event registration in JavaFX and MySQL, with waitlists and ticket check-in | [Live site](https://eventra-five-nu.vercel.app/) |
+
 ## Tech
 
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
