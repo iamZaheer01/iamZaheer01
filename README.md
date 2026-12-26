@@ -23,20 +23,20 @@ Scores every payment as it happens, explains each decision, and checks itself wh
 
 ## More projects
 
-### 📏 [Plumbline: linear regression from scratch](https://github.com/iamZaheer01/plumbline)
+### 🛒 [SmartCart: customer segmentation](https://github.com/iamZaheer01/SmartCart-Customer-Segmentation)
 
-Linear regression built from the maths up in NumPy and SciPy, then used to study diabetes progression in 442 real patients.
+Groups 2,240 e-commerce customers by how they buy, so marketing can treat each group differently.
 
-- Matches certified answers from **NIST**, the US standards institute, to **8+ digits**
-- Shows the textbook formula getting **7** digits right where QR gets **11**
-- p-values, confidence and prediction intervals, ridge, lasso and assumption checks, tested against statsmodels and scikit-learn
+- Found three segments: Premium Shoppers are **29%** of customers but **59%** of spend
+- Flags **239** premium customers who have gone quiet, worth **24%** of all spend, as a win-back list
+- Compared K-Means with three other clustering algorithms, and checked the segments hold up when the data is resampled
 
 | Project | What it does | Result |
 |---|---|---|
-| 🛒 [SmartCart](https://github.com/iamZaheer01/SmartCart-Customer-Segmentation) | Groups 2,240 shoppers by how they buy, using K-Means | Three segments, plus a win-back list of 239 quiet customers behind 24% of spend |
 | 🩺 [NovaGen](https://github.com/iamZaheer01/NovaGen-Health-Risk-Classifier) | Classifies health risk from lifestyle data, comparing five models | Tuned Random Forest: 93.9% test accuracy, 0.985 ROC-AUC |
 | 🛍️ [ShopSmart](https://github.com/iamZaheer01/ShopSmart-Purchase-Intent-Predictor) | Predicts which online shoppers will buy, using a decision tree | Catches 83% of buyers at 50% precision |
 | 🏦 [RiskRadar](https://github.com/iamZaheer01/RiskRadar) | Screens loan applications, comparing three models | Logistic Regression: 88% accuracy, 0.81 F1 |
+| 📏 [Plumbline](https://github.com/iamZaheer01/plumbline) | Linear regression from scratch in NumPy and SciPy | Matches certified NIST answers to 8+ digits |
 | 🎟️ [Eventra](https://github.com/iamZaheer01/Eventra) (group project) | Event registration in JavaFX and MySQL, with waitlists and ticket check-in | [Live site](https://eventra-five-nu.vercel.app/) |
 
 ## Tech
