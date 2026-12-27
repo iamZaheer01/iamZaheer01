@@ -21,18 +21,18 @@ Scores every payment as it happens, explains each decision, and checks itself wh
 
 [![Argus](https://github.com/iamZaheer01/argus/raw/main/docs/img/banner.png)](https://github.com/iamZaheer01/argus)
 
-### 🫀 [Tidemark: is a drop in heart function real?](https://github.com/iamZaheer01/tidemark)
+### 🫀 [Ironheart: is a drop in heart function real?](https://github.com/iamZaheer01/ironheart)
 
 Compares two heart ultrasounds of the same patient and answers **drop**, **no drop** or **can't tell**, with a cap on how often it is wrong.
 
 - In simulation, wrongly clears **4** of 100 patients with a big fall in heart function (simple 10-point rule: 39)
 - The trade-off: about half of patients get "can't tell" instead of a guess
-- Early research. The AI it relies on was tested on **500 real patients**; Tidemark itself still needs patients scanned twice
+- Early research. The AI it relies on was tested on **500 real patients**; Ironheart itself still needs patients scanned twice
 
-<a href="https://github.com/iamZaheer01/tidemark">
+<a href="https://github.com/iamZaheer01/ironheart">
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="https://github.com/iamZaheer01/tidemark/raw/main/images/banner-still.webp">
-  <img src="https://github.com/iamZaheer01/tidemark/raw/main/images/banner.webp" width="100%" alt="Tidemark: a beating heart on ultrasound, next to a wave showing how full its main chamber is">
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://github.com/iamZaheer01/ironheart/raw/main/images/banner-still.webp">
+  <img src="https://github.com/iamZaheer01/ironheart/raw/main/images/banner.webp" width="100%" alt="Ironheart: a beating heart on ultrasound, next to a wave showing how full its main chamber is">
 </picture>
 </a>
 
