@@ -8,7 +8,7 @@
   📧 <a href="mailto:mohammadzaheerwork6@gmail.com">mohammadzaheerwork6@gmail.com</a>
 </p>
 
-## Featured project
+## Featured projects
 
 ### 👁️ [Argus: real-time payment fraud detection](https://github.com/iamZaheer01/argus)
 
@@ -20,6 +20,21 @@ Scores every payment as it happens, explains each decision, and checks itself wh
 - **[Try the live demo](https://argus-fraud.vercel.app)**: launch an attack and watch it get caught
 
 [![Argus](https://github.com/iamZaheer01/argus/raw/main/docs/img/banner.png)](https://github.com/iamZaheer01/argus)
+
+### 🫀 [Tidemark: is a drop in heart function real?](https://github.com/iamZaheer01/tidemark)
+
+Compares two heart ultrasounds of the same patient and answers **drop**, **no drop** or **can't tell**, with a cap on how often it is wrong.
+
+- Wrongly clears **4** of 100 patients with a big fall in heart function (simple 10-point rule: 39)
+- The trade-off: about half of patients get "can't tell" instead of a guess
+- Early research, tested on **simulated patients** only. Real scans are the next step
+
+<a href="https://github.com/iamZaheer01/tidemark">
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://github.com/iamZaheer01/tidemark/raw/main/images/banner-still.webp">
+  <img src="https://github.com/iamZaheer01/tidemark/raw/main/images/banner.webp" width="100%" alt="Tidemark: a beating heart on ultrasound, next to a wave showing how full its main chamber is">
+</picture>
+</a>
 
 ## More projects
 
