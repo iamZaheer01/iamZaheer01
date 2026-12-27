@@ -25,9 +25,9 @@ Scores every payment as it happens, explains each decision, and checks itself wh
 
 Compares two heart ultrasounds of the same patient and answers **drop**, **no drop** or **can't tell**, with a cap on how often it is wrong.
 
-- Wrongly clears **4** of 100 patients with a big fall in heart function (simple 10-point rule: 39)
+- In simulation, wrongly clears **4** of 100 patients with a big fall in heart function (simple 10-point rule: 39)
 - The trade-off: about half of patients get "can't tell" instead of a guess
-- Early research, tested on **simulated patients** only. Real scans are the next step
+- Early research. The AI it relies on was tested on **500 real patients**; Tidemark itself still needs patients scanned twice
 
 <a href="https://github.com/iamZaheer01/tidemark">
 <picture>
