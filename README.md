@@ -36,6 +36,22 @@ Compares two heart ultrasounds of the same patient and answers **drop**, **no dr
 </picture>
 </a>
 
+### 🧠 [Blindspot: what could the AI have missed?](https://github.com/iamZaheer01/blindspot)
+
+Plants made-up bleeds of known sizes into a brain scan an AI called clear, to find the smallest one it would reliably have caught.
+
+- Tested with a published AI on **211 real CT scans**
+- Planted bleeds pointed to a weak spot along the skull: **91 of 257** needed more than 5 ml or were never caught, against 3 of 479 inside the brain
+- Then I checked that on **155 real bleeds**, and my prediction failed: 3 of 36 missed along the skull, 10 of 90 inside the brain. The result is published as it came out
+- Early research, not a medical device
+
+<a href="https://github.com/iamZaheer01/blindspot">
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://github.com/iamZaheer01/blindspot/raw/main/images/banner-still.webp">
+  <img src="https://github.com/iamZaheer01/blindspot/raw/main/images/banner.webp" width="100%" alt="Blindspot: two drawn brain scans with a growing planted bleed. The AI notices the deep one early and the one along the skull late">
+</picture>
+</a>
+
 ## More projects
 
 ### 🛒 [SmartCart: customer segmentation](https://github.com/iamZaheer01/SmartCart-Customer-Segmentation)
