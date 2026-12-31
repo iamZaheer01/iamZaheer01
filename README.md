@@ -64,6 +64,7 @@ Groups 2,240 e-commerce customers by how they buy, so marketing can treat each g
 
 | Project | What it does | Result |
 |---|---|---|
+| 🔍 [Squint](https://github.com/iamZaheer01/squint) | Recognises what's in tiny 32×32 pictures, using a CNN in PyTorch | 78.9% test accuracy, with the overfitting gap cut from 20 points to 4 |
 | 🩺 [NovaGen](https://github.com/iamZaheer01/NovaGen-Health-Risk-Classifier) | Classifies health risk from lifestyle data, comparing five models | Tuned Random Forest: 93.9% test accuracy, 0.985 ROC-AUC |
 | 🛍️ [ShopSmart](https://github.com/iamZaheer01/ShopSmart-Purchase-Intent-Predictor) | Predicts which online shoppers will buy, using a decision tree | Catches 83% of buyers at 50% precision |
 | 🏦 [RiskRadar](https://github.com/iamZaheer01/RiskRadar) | Screens loan applications, comparing three models | Logistic Regression: 88% accuracy, 0.81 F1 |
