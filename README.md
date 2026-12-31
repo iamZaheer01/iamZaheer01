@@ -65,6 +65,7 @@ Groups 2,240 e-commerce customers by how they buy, so marketing can treat each g
 | Project | What it does | Result |
 |---|---|---|
 | 🔍 [Squint](https://github.com/iamZaheer01/squint) | Recognises what's in tiny 32×32 pictures, using a CNN in PyTorch | 78.9% test accuracy, with the overfitting gap cut from 20 points to 4 |
+| 🔥 [Twinfire](https://github.com/iamZaheer01/twinfire) | Two small neural networks in PyTorch: one names date fruits, the other predicts power plant output | 94.4% test accuracy on 7 fruit types; R² 0.933 on power output |
 | 🩺 [NovaGen](https://github.com/iamZaheer01/NovaGen-Health-Risk-Classifier) | Classifies health risk from lifestyle data, comparing five models | Tuned Random Forest: 93.9% test accuracy, 0.985 ROC-AUC |
 | 🛍️ [ShopSmart](https://github.com/iamZaheer01/ShopSmart-Purchase-Intent-Predictor) | Predicts which online shoppers will buy, using a decision tree | Catches 83% of buyers at 50% precision |
 | 🏦 [RiskRadar](https://github.com/iamZaheer01/RiskRadar) | Screens loan applications, comparing three models | Logistic Regression: 88% accuracy, 0.81 F1 |
@@ -77,6 +78,7 @@ Groups 2,240 e-commerce customers by how they buy, so marketing can treat each g
 ![NumPy](https://img.shields.io/badge/NumPy-013243?logo=numpy&logoColor=white)
 ![pandas](https://img.shields.io/badge/pandas-150458?logo=pandas&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white)
 ![LightGBM](https://img.shields.io/badge/LightGBM-2b6cb0)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white)
