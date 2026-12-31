@@ -21,6 +21,17 @@ Scores every payment as it happens, explains each decision, and checks itself wh
 
 [![Argus](https://github.com/iamZaheer01/argus/raw/main/docs/img/banner.png)](https://github.com/iamZaheer01/argus)
 
+### 🌊 [Undertow: how much of a laundering ring do you see?](https://github.com/iamZaheer01/undertow)
+
+Groups suspicious accounts into cases, picks the 50 an investigator should open each day, then shows what each one missed.
+
+- The most complete case for each ring shows **37.3%** of its accounts on average (hand-written red flags: 14.9%)
+- Tested once on **28.8 million** payments it had never seen. The data is synthetic
+- What it still misses: 208 of the 366 rings were never touched
+- **[Try the live site](https://iamzaheer01.github.io/undertow/)**: judge five cases, laundering or ordinary?
+
+[![Undertow: a map of one laundering case, with dashed lines to the 13 accounts it missed](images/undertow.png)](https://github.com/iamZaheer01/undertow)
+
 ### 🫀 [Ironheart: is a drop in heart function real?](https://github.com/iamZaheer01/ironheart)
 
 Compares two heart ultrasounds of the same patient and answers **drop**, **no drop** or **can't tell**, with a cap on how often it is wrong.
