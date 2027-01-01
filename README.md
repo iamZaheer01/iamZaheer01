@@ -34,9 +34,9 @@ Groups suspicious accounts into cases, picks the 50 an investigator should open 
 
 ### 🌾 [Mirage: when the harvest fails, does drought insurance pay?](https://github.com/iamZaheer01/mirage)
 
-Checks rainfall insurance against 39,217 real harvests in 24 African countries, using satellite-based rainfall maps.
+Checks a typical rainfall insurance contract against 39,217 real harvests in 24 African countries, using satellite-based rainfall maps.
 
-- It paid nothing in **3,884 of 5,903** crop failures, about two in three (paying in random years would miss 80%)
+- It would have paid nothing in **3,884 of 5,903** crop failures, about two in three (paying in random years would miss 80%)
 - Half the countries were kept hidden for one final test. There it missed **62%**
 - A satellite plant-health idea looked like a big win, then failed on the hidden countries. Published as it came out
 - **[Explore the live map](https://iamzaheer01.github.io/mirage/)**: pick any region and year, and see if the insurance would have paid
