@@ -32,6 +32,17 @@ Groups suspicious accounts into cases, picks the 50 an investigator should open 
 
 [![Undertow: a map of one laundering case, with dashed lines to the 13 accounts it missed](images/undertow.png)](https://github.com/iamZaheer01/undertow)
 
+### 🌾 [Mirage: when the harvest fails, does drought insurance pay?](https://github.com/iamZaheer01/mirage)
+
+Checks rainfall insurance against 39,217 real harvests in 24 African countries, using satellite-based rainfall maps.
+
+- It paid nothing in **3,884 of 5,903** crop failures, about two in three (paying in random years would miss 80%)
+- Half the countries were kept hidden for one final test. There it missed **62%**
+- A satellite plant-health idea looked like a big win, then failed on the hidden countries. Published as it came out
+- **[Explore the live map](https://iamzaheer01.github.io/mirage/)**: pick any region and year, and see if the insurance would have paid
+
+[![Mirage: a map of Africa in 2011 showing where crops failed and where the insurance paid nothing](images/mirage.png)](https://github.com/iamZaheer01/mirage)
+
 ### 🫀 [Ironheart: is a drop in heart function real?](https://github.com/iamZaheer01/ironheart)
 
 Compares two heart ultrasounds of the same patient and answers **drop**, **no drop** or **can't tell**, with a cap on how often it is wrong.
